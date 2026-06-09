@@ -1,0 +1,44 @@
+/*
+ * Ummah Connect — canonical :root design tokens.
+ * Source of truth: 02_DESIGN_SYSTEM.md.
+ * Phase 1 scaffold; finalized in Phase 2.
+ */
+:root {
+  /* Colors */
+  --gold: #c9a24b;
+  --emerald: #0e5c4a;
+  --ink: #0b0b0c;
+  --paper: #fbf9f4;
+  --white: #ffffff;
+
+  /* Spacing (4dp baseline grid) */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-6: 24px;
+  --s-8: 32px;
+  --s-12: 48px;
+  --s-16: 64px;
+  --s-20: 80px;
+
+  /* Radius */
+  --r-sm: 8px;
+  --r-md: 12px;
+  --r-lg: 20px;
+  --r-pill: 999px;
+
+  /* Shadow */
+  --shadow-card: 0 8px 24px rgba(11, 11, 12, 0.08);
+  --shadow-float: 0 12px 40px rgba(11, 11, 12, 0.12);
+
+  /* Motion */
+  --motion-button: 100ms;
+  --motion-dialog: 220ms;
+  --motion-sheet: 280ms;
+
+  /* Fonts */
+  --font-ui: 'Syne', system-ui, sans-serif;
+  --font-serif: 'Amiri', serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}

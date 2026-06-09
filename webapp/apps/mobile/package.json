@@ -1,0 +1,17 @@
+{
+  "name": "@ummah/mobile",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Nusuk mobile app (React Native + Expo). Phase 1 placeholder — full Expo bundler is wired up in a native-capable environment.",
+  "scripts": {
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@ummah/design-tokens": "workspace:*",
+    "@ummah/schemas": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3"
+  }
+}
